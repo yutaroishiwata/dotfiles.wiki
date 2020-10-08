@@ -34,17 +34,17 @@ $ git branch -a //リモートとローカルのブランチの一覧
 $ git branch -r //リモートブランチの一覧
 $ git checkout -b branch_name origin/branch_name //リモートブランチへチェックアウト
 ```
-差分確認/インデックスにStage
+差分確認・インデックスにStage
+```javascript
+$ git diff　//差分確認（Ctrl+f,Ctrl+bで1ページ分スクロール）
+$ git diff --stat //差分量確認
+$ git add .  //全てのファイル
 
-    $ git diff　//差分確認（Ctrl+f,Ctrl+bで1ページ分スクロール）
-    $ git diff --stat //差分量確認
-    $ git add .  //全てのファイル
-    
-    $ git status //現在の状態を表示
-    $ git diff --staged　//stage環境にあげたファイルの変更箇所を表示
-    $ git reset HEAD .　//aadの取り消し
-    $ git log //commitの履歴を表示
-
+$ git status //現在の状態を表示
+$ git diff --staged　//stage環境にあげたファイルの変更箇所を表示
+$ git reset HEAD .　//aadの取り消し
+$ git log //commitの履歴を表示
+```
 Stageしたファイルを作業ツリーに戻す
 
     $ git reset HEAD -- <ファイル名>
@@ -74,9 +74,10 @@ Stageしたファイルを作業ツリーに戻す
 ----------
 
 直前のコミットを取り消し
-
-    $ git reset --hard HEAD^
-
+```javascript
+$ git reset --hard HEAD^
+$ git push -f //すでにリモートにpushしてしまってる場合には変更内容を強制pushする
+```
 スタッシュ
 
     $ git stash save //saveは省略可能
