@@ -1,0 +1,1 @@
+参考： [みちしるべ](http://orangeclover.hatenablog.com/entry/2017/02/22/213200),  [Terminalの入力が異常になったときの直し方](https://qiita.com/m-sakano/items/7f1afc7eb452a1a57015),  [コミットの取り消し、打ち消し、上書き](https://qiita.com/shuntaro_tamura/items/06281261d893acf049ed)
