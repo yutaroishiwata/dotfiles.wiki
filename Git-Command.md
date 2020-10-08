@@ -2,36 +2,38 @@
 基本コマンド
 ----------
 
+
+
 既存のリポジトリをクローン
-
-    mkdir [ディレクトリ] //ローカルディレクトリ作成
-    git clone [リポジトリ] [ディレクトリ]　//既存のリポジトリをクローン
-    git init　//.gitサブディレクトリが生成される（自動で生成されるかかも）
-
+```javascript
+mkdir [ディレクトリ] //ローカルディレクトリ作成
+git clone [リポジトリ] [ディレクトリ]　//既存のリポジトリをクローン
+git init　//.gitサブディレクトリが生成される（自動で生成されるかかも）
+```
 設定
-
-    $ git config --list
-    $ git config --global user.name "yutaroishiwata"
-    $ git config --global user.email "yutaro.ishiwata@gmail.com"
-    $ git config --global --list
-
+```javascript
+$ git config --list
+$ git config --global user.name "yutaroishiwata"
+$ git config --global user.email "yutaro.ishiwata@gmail.com"
+$ git config --global --list
+```
 リモート環境の変更内容をローカルにpull
-
-    $ git fetch　//--prune fetchやpullする際に自動的にリモートで削除されているリモートブランチを削除してくれる。
-    $ git pull
-
+```javascript
+$ git fetch　//--prune fetchやpullする際に自動的にリモートで削除されているリモートブランチを削除してくれる。
+$ git pull
+```
 新規ブランチ作成
-
-    $ git branch [branch_name]  //ブランチの作成
-    $ git checkout [branch_name]  //ブランチの移動
-    $ git checkout -b [branch_name]　//新規ブランチを作成しチックアウト
-    $ git branch -d [branch_name]  //ブランチの削除
-    $ git branch -m [branch_name]  //現在のブランチ名の変更
-    $ git branch // ローカルブランチの一覧
-    $ git branch -a //リモートとローカルのブランチの一覧
-    $ git branch -r //リモートブランチの一覧
-    $ git checkout -b branch_name origin/branch_name //リモートブランチへチェックアウト
-
+```javascript
+$ git branch [branch_name]  //ブランチの作成
+$ git checkout [branch_name]  //ブランチの移動
+$ git checkout -b [branch_name]　//新規ブランチを作成しチックアウト
+$ git branch -d [branch_name]  //ブランチの削除
+$ git branch -m [branch_name]  //現在のブランチ名の変更
+$ git branch // ローカルブランチの一覧
+$ git branch -a //リモートとローカルのブランチの一覧
+$ git branch -r //リモートブランチの一覧
+$ git checkout -b branch_name origin/branch_name //リモートブランチへチェックアウト
+```
 差分確認/インデックスにStage
 
     $ git diff　//差分確認（Ctrl+f,Ctrl+bで1ページ分スクロール）
