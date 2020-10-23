@@ -20,11 +20,14 @@
 - **Aruduino IDE**
 
 ## System Preference
+#### Sync files via iCloud Drive
+- AppleID > iCloud > iCloud Drive > Options > ✅ Desktop & Documents Folders
+
 #### Add keyboard source
 - Keyboard > Input Sources > Japanese
 
 #### Change keyboard type key
-- Keyboard > Input Sources > ✅ Use the Caps Lock key to switch to and from ABC
+- Keyboard > Input Sources > ✅ Use the Caps Lock key to switch to and from Romaji
 
 #### Key repeat fastest
 - Keyboard > keyboard > Key Repeat
@@ -41,9 +44,8 @@
 #### Unlock with Apple Watch
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
+## Development
 Command二回押しでClipy起動
-Apple WatchでMac のロックを解除でみるように変更
-Caps Lockを英字、ローマ字切り替えに割り当て
 ドットから始まるファイルを表示するように変更
 表示
 defaults write com.apple.finder AppleShowAllFiles true
