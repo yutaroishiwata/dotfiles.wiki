@@ -1,1 +1,2 @@
-Welcome to the dotfiles wiki!
+## Command cheat sheet
+[Git Commands](https://github.com/yutaroishiwata/dotfiles/wiki/Git-Commands)
