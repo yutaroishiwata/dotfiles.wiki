@@ -1,3 +1,4 @@
 ## dotfiles Wiki Contents
-### Command cheat sheet
+### Command Cheat Sheet
 - [Git Commands](https://github.com/yutaroishiwata/dotfiles/wiki/Git-Commands)
+- [Vim Commands](https://github.com/yutaroishiwata/dotfiles/wiki/Vim-Commands)
