@@ -38,7 +38,7 @@
 #### Use standard function keys
 - Keyboard > keyboard > ✅ Use F1, F2, etc. as standard function keys
 
-#### Firewall ON
+#### ON Firewall
 - Security & Privacy > Firewall > Turn On Firewall
 
 #### Unlock with Apple Watch
