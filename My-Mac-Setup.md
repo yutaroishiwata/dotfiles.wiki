@@ -8,8 +8,8 @@
 - **Mac Vim** - Text editor
 - **Xcode** - IDE for MacOS
 - **VS code** - Code editor
-- **Processing IDE**
-- **Aruduino IDE**
+- **[Processing](https://processing.org/download/)**  - IDE for Processing
+- **[Aruduino](https://www.arduino.cc/en/main/software)** - IDE for Aruduino
 ### Design
 - **Sketch** - UI design
 - **Figma** - UI design
