@@ -41,7 +41,7 @@
 #### ON Firewall
 - Security & Privacy > Firewall > Turn On Firewall
 
-#### Unlock with Apple Watch
+#### Unlock Mac with Apple Watch
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
 ## Development
