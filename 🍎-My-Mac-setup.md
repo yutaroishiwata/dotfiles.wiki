@@ -1,20 +1,20 @@
 ## Application
 - **[iTerm2](https://iterm2.com)** - amaizing terminal
-- **Mac Vim** - Text editor
+- **Mac Vim** - text editor
 - **Noto** - note taking app
 - **Spark** - mailer
 - **Sketch** - UI design
 - **Figma** - UI design
 - **X code** - IDE for IOS app development
-- **VS code** - Text editor
-- **Spotify** - Music streaming service
+- **VS code** - text editor
+- **Spotify** - music streaming service
 - **Capture one** - photo editor
 - **Clipy**  - snippet tool
-- **Magnet** - Organize workspace
+- **Magnet** - organize workspace
 - **SF Symbols** 
 - **RightFont5** - font manager
 - **DeepL** - translation
-- **1Passwords** - Password manager
+- **1Passwords** - password manager
 - **Google chrome** - browser
 - **Processing IDE**
 - **Aruduino IDE**
