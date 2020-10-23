@@ -5,7 +5,7 @@
 - **Spark** - Mailer
 - **Sketch** - UI design
 - **Figma** - UI design
-- **X code** - IDE for IOS app development
+- **Xcode** - IDE for IOS app development
 - **VS code** - Text editor
 - **Spotify** - Music streaming service
 - **Capture one** - Photo editor
