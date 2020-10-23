@@ -1,24 +1,32 @@
 ## Applications
+### Productivity
+- **Spark** - Email client
+- **Spotify** - Music streaming service
+- **1Passwords** - Password manager
+### Code
 - **[iTerm2](https://iterm2.com)** - Amaizing terminal
 - **Mac Vim** - Text editor
-- **Noto** - Note taking app
-- **Spark** - Mailer
-- **Sketch** - UI design
-- **Figma** - UI design
 - **Xcode** - IDE for IOS app development
-- **VS code** - Text editor
-- **Spotify** - Music streaming service
-- **Capture one** - Photo editor
-- **[Clipy](https://github.com/Clipy/Clipy)**  - Snippet tool
-- **Magnet** - Organize workspace
-- **SF Symbols** 
-- **RightFont5** - Font manager
-- **DeepL** - translation
-- **AppCleaner**
-- **1Passwords** - Password manager
-- **Google chrome** - Browser
+- **VS code** - Code editor
 - **Processing IDE**
 - **Aruduino IDE**
+### Design
+- **Sketch** - UI design
+- **Figma** - UI design
+- **Origami**
+- **RightFont5** - Font manager
+- **SF Symbols** 
+### Writing
+- **Noto** - Note taking app
+### Images
+- **Capture one** - Photo editor
+### Utilities
+- **[Clipy](https://github.com/Clipy/Clipy)**  - Snippet tool
+- **Magnet** - Organize workspace
+- **DeepL** - translation
+- **AppCleaner**
+### Browsers
+- **Google chrome** - Browser
 
 ## System Preference
 #### Sync files via iCloud Drive
