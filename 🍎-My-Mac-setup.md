@@ -1,5 +1,5 @@
 ## Application
-- **[iTerm2](https://iterm2.com)**
+- **[iTerm2](https://iterm2.com)** - amaizing terminal
 - **Mac Vim** - Text editor
 - **Noto** - note taking app
 - **Spark** - mailer
