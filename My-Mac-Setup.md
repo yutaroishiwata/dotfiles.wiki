@@ -6,7 +6,7 @@
 ### Code
 - **[iTerm2](https://iterm2.com)** - Amaizing terminal
 - **Mac Vim** - Text editor
-- **Xcode** - IDE for IOS app development
+- **Xcode** - IDE for MacOS
 - **VS code** - Code editor
 - **Processing IDE**
 - **Aruduino IDE**
