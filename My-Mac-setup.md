@@ -14,6 +14,7 @@
 - **SF Symbols** 
 - **RightFont5** - font manager
 - **DeepL** - translation
+- **AppCleaner**
 - **1Passwords** - password manager
 - **Google chrome** - browser
 - **Processing IDE**
