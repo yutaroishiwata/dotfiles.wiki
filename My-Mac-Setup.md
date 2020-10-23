@@ -1,4 +1,4 @@
-## Application
+## Applications
 - **[iTerm2](https://iterm2.com)** - amaizing terminal
 - **Mac Vim** - text editor
 - **Noto** - note taking app
