@@ -18,24 +18,30 @@
 - **Google chrome** - browser
 - **Processing IDE**
 - **Aruduino IDE**
-## 情報、ファイル管理
-### Memo
-Noto
-### Account management
-1Passwords
-### Schedule management
-Calendar
-### ToDo management
-Remainder
 
-## Settings
-キーボード/入力ソース 日本語 のみに変更
-キーボード/入力ソース Caps Lockの動作：オンの時に「英字」を入力
-キーのリピート最速
-リピート入力認識までの時間最速
+## System Preference
+#### Add keyboard source
+- Keyboard > Input Sources > Japanese
+
+#### Change keyboard type key
+- Keyboard > Input Sources > ✅ Use the Caps Lock key to switch to and from ABC
+
+#### Key repeat fastest
+- Keyboard > keyboard > Key Repeat
+
+#### Delay until repeat shortest
+- Keyboard > keyboard > Delay Until Repeat
+
+#### Use standard function keys
+- Keyboard > keyboard > ✅ Use F1, F2, etc. as standard function keys
+
+#### Firewall ON
+- Security & Privacy > Firewall > Turn On Firewall
+
+#### Unlock with Apple Watch
+- Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
+
 Command二回押しでClipy起動
-F1、F2などのキーを標準のファンクションキーとして使用にチェック
-ファイアーウォール：オンにする
 Apple WatchでMac のロックを解除でみるように変更
 Caps Lockを英字、ローマ字切り替えに割り当て
 ドットから始まるファイルを表示するように変更
