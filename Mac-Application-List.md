@@ -1,16 +1,23 @@
 ## Application
-- MacVim
-- Sketch
-- Xcode
-- iTerm
-- Adobe (Ai、Ps、Xd、Lr)
-- Visual Studio Code
-- Chrome
-* Processing IDE
-* Aruduino IDE
-* Clipy
-* f.lux
-* Kicad
+- **iTerm**
+- **Mac Vim** - Text editor
+- **Noto** - note taking app
+- **Spark** - mailer
+- **Sketch** - UI design
+- **Figma** - UI design
+- **X code** - IDE for IOS app development
+- **VS code** - Text editor
+- **Spotify** - Music streaming service
+- **Capture one** - photo editor
+- **Clipy**  - snippet tool
+- **Magnet** - Organize workspace
+- **SF Symbols** 
+- **RightFont5** - font manager
+- **DeepL**
+- **1Passwords** - Password manager
+- **Google chrome** - browser
+- **Processing IDE**
+- **Aruduino IDE**
 ## 情報、ファイル管理
 ### Memo
 Noto
