@@ -9,7 +9,7 @@
 - **VS code** - text editor
 - **Spotify** - music streaming service
 - **Capture one** - photo editor
-- **Clipy**  - snippet tool
+- **[Clipy](https://github.com/Clipy/Clipy)**  - snippet tool
 - **Magnet** - organize workspace
 - **SF Symbols** 
 - **RightFont5** - font manager
@@ -45,26 +45,13 @@
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
 ## Development
-Homebrew（パケージ管理システム）
+#### [Install Homebrew](https://brew.sh)
 ```bash
-/usr/bin/ruby -e "$(curl `-fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-brew cask search <パッケージ名>`
-brew cask install <パッケージ名>`
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" 
 ```
-インストールパッケージ
+#### [Install Gulp CLI](https://gulpjs.com/docs/en/getting-started/quick-start/)
 ```bash
-brew install tree
-Node.js（Nodebrew からインストール）
-$ nodebrew ls-remote
-$ nodebrew install-binary v8.1.4
-$ nodebrew use v8.1.4
-```
-Gulp
-```bash
-npm install gulp-cli -g
-npm install gulp -D
-touch gulpfile.js
-gulp --help
+$ npm install --global gulp-cli
 ```
 
 ## Misc
