@@ -1,5 +1,5 @@
 ## Application
-- **iTerm**
+- **[iTerm2](https://iterm2.com)**
 - **Mac Vim** - Text editor
 - **Noto** - note taking app
 - **Spark** - mailer
@@ -13,7 +13,7 @@
 - **Magnet** - Organize workspace
 - **SF Symbols** 
 - **RightFont5** - font manager
-- **DeepL**
+- **DeepL** - translation
 - **1Passwords** - Password manager
 - **Google chrome** - browser
 - **Processing IDE**
