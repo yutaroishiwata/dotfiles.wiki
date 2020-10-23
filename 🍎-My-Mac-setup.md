@@ -49,6 +49,14 @@
 ```bash
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" 
 ```
+#### [Install Node.js with nodebrew](https://github.com/hokaccha/nodebrew)
+```bash
+$ brew install nodebrew
+$ nodebrew -v
+$ echo 'export PATH=$PATH:$HOME/.nodebrew/current/bin' >> ~/.bash_profile
+$ nodebrew ls-remote
+$ nodebrew install-binary <THE-VERSION-YOU-WANT>
+```
 #### [Install Gulp CLI](https://gulpjs.com/docs/en/getting-started/quick-start/)
 ```bash
 $ npm install --global gulp-cli
