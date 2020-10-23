@@ -24,7 +24,7 @@
 - AppleID > iCloud > iCloud Drive > Options > ✅ Desktop & Documents Folders
 
 #### Add keyboard source
-- Keyboard > Input Sources > Japanese
+- Keyboard > Input Sources > ➕ > Japanese - Romaji
 
 #### Change keyboard type key
 - Keyboard > Input Sources > ✅ Use the Caps Lock key to switch to and from Romaji
