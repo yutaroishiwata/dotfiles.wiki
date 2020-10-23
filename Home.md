@@ -4,4 +4,4 @@
 - [Vim Commands](https://github.com/yutaroishiwata/dotfiles/wiki/Vim-Commands)
 
 ### General Settings
-- [My Mac setup]
+- [My Mac Setup](https://github.com/yutaroishiwata/dotfiles/wiki/🍎-My-Mac-setup)
