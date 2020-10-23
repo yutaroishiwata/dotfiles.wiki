@@ -45,23 +45,14 @@
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
 ## Development
-Command二回押しでClipy起動
-ドットから始まるファイルを表示するように変更
-表示
-defaults write com.apple.finder AppleShowAllFiles true
-killall Finder
-非表示
-defaults write com.apple.finder AppleShowAllFiles false
-killall Finder
-CLIでインストール
 Homebrew（パケージ管理システム）
-```
+```bash
 /usr/bin/ruby -e "$(curl `-fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 brew cask search <パッケージ名>`
 brew cask install <パッケージ名>`
 ```
 インストールパッケージ
-```
+```bash
 brew install tree
 Node.js（Nodebrew からインストール）
 $ nodebrew ls-remote
@@ -69,9 +60,15 @@ $ nodebrew install-binary v8.1.4
 $ nodebrew use v8.1.4
 ```
 Gulp
-```
+```bash
 npm install gulp-cli -g
 npm install gulp -D
 touch gulpfile.js
 gulp --help
 ```
+
+## Misc
+#### Clipy settings
+- Clipy > Prefarence > Shortcuts > main : command double tap
+- Clipy > Prefarence > Shortcuts > History : Shift + Command + H
+- Clipy > Prefarence > Shortcuts > Snippets : Shift + Command + S
