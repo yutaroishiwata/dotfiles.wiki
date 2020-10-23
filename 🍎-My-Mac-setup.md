@@ -69,6 +69,6 @@ gulp --help
 
 ## Misc
 #### Clipy settings
-- Clipy > Prefarence > Shortcuts > main : command double tap
-- Clipy > Prefarence > Shortcuts > History : Shift + Command + H
-- Clipy > Prefarence > Shortcuts > Snippets : Shift + Command + S
+- Clipy > Prefarence > Shortcuts > main : `command double tap`
+- Clipy > Prefarence > Shortcuts > History : `Shift + Command + H`
+- Clipy > Prefarence > Shortcuts > Snippets : `Shift + Command + S`
