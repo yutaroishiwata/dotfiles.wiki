@@ -58,6 +58,10 @@
 ```bash
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" 
 ```
+#### [Install Tmux](https://linuxize.com/post/getting-started-with-tmux/)
+```bash
+$ brew install tmux 
+```
 #### [Install Node.js with nodebrew](https://github.com/hokaccha/nodebrew)
 ```bash
 $ brew install nodebrew
