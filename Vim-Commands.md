@@ -174,8 +174,8 @@ find ファイル名  バス設定後、指定したディレクトリからフ�
 
 ターミナル起動
 
-    :terminal
-    :terminal bash //bashを指定して起動
+    :term
+    :term bash //bashを指定して起動
 
 ターミナル終了
 
