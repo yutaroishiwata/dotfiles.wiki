@@ -336,8 +336,8 @@ gvimの表示言語を変更
 ここに新規で、変数名:"LANG"　変数値:"en_US/CP932" を追加する。
 
 ## 参考リンク：
-[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
-[よく使う Vim のコマンドまとめ](https://qiita.com/hide/items/5bfe5b322872c61a6896)
-[VimmerなGit使いはfugitive.vimを今すぐ入れたほうがいい](http://blog.yuku-t.com/entry/20110427/1303868482)
-[Vimで高速で移動~プラグインなしでの移動まとめ~](https://qiita.com/takeharu/items/9d1c3577f8868f7b07b5)
-[覚えておきたい Vim コマンド 備忘録](https://qiita.com/colorrabbit/items/755cfbb0e97d48280775)
+[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)  
+[よく使う Vim のコマンドまとめ](https://qiita.com/hide/items/5bfe5b322872c61a6896)  
+[VimmerなGit使いはfugitive.vimを今すぐ入れたほうがいい](http://blog.yuku-t.com/entry/20110427/1303868482)  
+[Vimで高速で移動~プラグインなしでの移動まとめ~](https://qiita.com/takeharu/items/9d1c3577f8868f7b07b5)  
+[覚えておきたい Vim コマンド 備忘録](https://qiita.com/colorrabbit/items/755cfbb0e97d48280775)  
