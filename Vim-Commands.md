@@ -323,7 +323,7 @@ Git操作用プラグイン
 | Enter | ファイルを開く  |
 | C-t   | 新しい画面で開く |
 
-# 応用編
+# その他
 ### エラー対処
 上書きするには 'fenc' を空にしてください' みたいなエラーが出たら.
 `write error, conversion failed (make 'fenc' empty to override)`
