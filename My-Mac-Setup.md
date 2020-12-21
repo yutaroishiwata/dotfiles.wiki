@@ -66,7 +66,7 @@ $ brew install tmux
 ```bash
 $ brew install nodebrew
 $ nodebrew -v
-$ echo 'export PATH=$PATH:$HOME/.nodebrew/current/bin' >> ~/.zshrc
+$ echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc
 $ nodebrew ls-remote
 $ nodebrew install-binary <THE-VERSION-YOU-WANT>
 ```
