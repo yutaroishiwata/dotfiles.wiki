@@ -80,3 +80,10 @@ $ npm install --global gulp-cli
 - Clipy > Prefarence > Shortcuts > main : `command double tap`
 - Clipy > Prefarence > Shortcuts > History : `Shift + Command + H`
 - Clipy > Prefarence > Shortcuts > Snippets : `Shift + Command + S`
+
+## M1 Homebrew setup
+```sh
+sudo mkdir /opt/homebrew
+sudo chown $USER /opt/homebrew
+curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C /opt/homebrew
+```
