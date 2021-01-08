@@ -25,6 +25,7 @@
 - **Magnet** - Organize workspace
 - **DeepL** - translation
 - **AppCleaner**
+- **PDF Expert**
 ### Browsers
 - **Google chrome** - Browser
 
