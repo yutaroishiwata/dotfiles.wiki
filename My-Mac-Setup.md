@@ -63,6 +63,11 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 ```bash
 $ brew install tmux 
 ```
+#### [Install neovim](https://neovim.io)
+```bash
+$ brew install neovim
+```
+
 #### [Install Node.js with nodebrew](https://github.com/hokaccha/nodebrew)
 ```bash
 $ brew install nodebrew
