@@ -67,7 +67,10 @@ $ brew install tmux
 ```bash
 $ brew install neovim
 ```
-
+#### [Install rbenv](https://github.com/rbenv/rbenv)
+```bash
+$ brew install rbenv
+```
 #### [Install Node.js with nodebrew](https://github.com/hokaccha/nodebrew)
 ```bash
 $ brew install nodebrew
