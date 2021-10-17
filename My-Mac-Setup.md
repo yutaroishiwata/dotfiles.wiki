@@ -92,6 +92,7 @@ $ npm install --global gulp-cli
 
 
 <h2><s>M1 Homebrew setup</s></h2>
+
 ```sh
 sudo mkdir /opt/homebrew
 sudo chown $USER /opt/homebrew
