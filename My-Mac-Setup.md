@@ -90,7 +90,8 @@ $ npm install --global gulp-cli
 - Clipy > Prefarence > Shortcuts > History : `Shift + Command + H`
 - Clipy > Prefarence > Shortcuts > Snippets : `Shift + Command + S`
 
-## M1 Homebrew setup
+
+<h2><s>M1 Homebrew setup</s></h2>
 ```sh
 sudo mkdir /opt/homebrew
 sudo chown $USER /opt/homebrew
