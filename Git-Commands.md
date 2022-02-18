@@ -31,7 +31,7 @@ $ git branch -m [branch_name]  //現在のブランチ名の変更
 $ git branch // ローカルブランチの一覧
 $ git branch -a //リモートとローカルのブランチの一覧
 $ git branch -r //リモートブランチの一覧
-$ git checkout -b branch_name origin/branch_name //リモートブランチへチェックアウト
+$ git checkout -b branch_name origin/branch_name //リモートブランチをローカルにクローンしてチェックアウト（originの付与は必須）
 ```
 差分確認・インデックスにStage
 ```javascript
