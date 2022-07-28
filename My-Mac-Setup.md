@@ -23,6 +23,7 @@
 ### Utilities
 - **[Clipy](https://github.com/Clipy/Clipy)**  - Snippet tool
 - **Magnet** - Organize workspace
+- **[MonitorControl](https://github.com/MonitorControl/MonitorControl#readme)** - Control display brightness & volume
 - **DeepL** - translation
 - **AppCleaner**
 - **PDF Expert**
