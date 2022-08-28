@@ -72,13 +72,12 @@ $ brew install neovim
 ```bash
 $ \curl -sSL https://get.rvm.io | bash -s stable --ruby
 ```
-#### [Install Node.js with nodebrew](https://github.com/hokaccha/nodebrew)
+#### [Install Node.js with nodenv](https://github.com/nodenv/nodenv)
 ```bash
-$ brew install nodebrew
-$ nodebrew -v
-$ echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc
-$ nodebrew ls-remote
-$ nodebrew install-binary <THE-VERSION-YOU-WANT>
+$ brew install nodenv
+$ echo 'eval "$(nodenv init -)"' >> ~/.zshrc
+$ nodenv install -l
+$ nodenv install <THE-VERSION-YOU-WANT>
 ```
 #### [Install Gulp CLI](https://gulpjs.com/docs/en/getting-started/quick-start/)
 ```bash
