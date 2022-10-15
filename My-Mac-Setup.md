@@ -72,6 +72,13 @@ $ brew install neovim
 ```bash
 $ \curl -sSL https://get.rvm.io | bash -s stable --ruby
 ```
+#### [Install pyenv](https://github.com/pyenv/pyenv)
+```bash
+$ brew install pyenv
+$ echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+$ echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+$ echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+```
 #### [Install Node.js with nodenv](https://github.com/nodenv/nodenv)
 ```bash
 $ brew install nodenv
