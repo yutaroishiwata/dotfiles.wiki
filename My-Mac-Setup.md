@@ -79,7 +79,7 @@ $ echo 'eval "$(nodenv init -)"' >> ~/.zshrc
 $ nodenv install -l
 $ nodenv install <THE-VERSION-YOU-WANT>
 ```
-#### [Install Gulp CLI](https://gulpjs.com/docs/en/getting-started/quick-start/)
+#### <s>[Install Gulp CLI](https://gulpjs.com/docs/en/getting-started/quick-start/)</s>
 ```bash
 $ npm install --global gulp-cli
 ```
