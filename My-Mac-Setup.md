@@ -1,8 +1,8 @@
 ## Applications
 ### Productivity
 - **Spark** - Email client
-- **Spotify** - Music streaming service
 - **1Passwords** - Password manager
+- **Habitify**
 ### Messaging
 - **Slack**
 - **Zoom**
@@ -31,11 +31,13 @@
 - **[Clipy](https://github.com/Clipy/Clipy)**  - Snippet tool
 - **Magnet** - Organize workspace
 - **[MonitorControl](https://github.com/MonitorControl/MonitorControl#readme)** - Control display brightness & volume
-- **DeepL** - translation
 - **AppCleaner**
-- **PDF Expert**
 ### Browsers
 - **Google chrome** - Browser
+### Archived
+- **PDF Expert**
+- **DeepL** - translation
+- **Spotify** - Music streaming service
 
 ## System Preference
 #### Sync files via iCloud Drive
