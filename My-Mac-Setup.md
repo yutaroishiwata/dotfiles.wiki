@@ -25,6 +25,7 @@
 - **SF Symbols** 
 ### Writing
 - **Noto** - Note taking app
+- **Everlog** - Journaling
 ### Images
 - **Capture one** - Photo editor
 ### Utilities
