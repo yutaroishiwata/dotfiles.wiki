@@ -14,6 +14,7 @@
 - **Sketch** - UI design
 - **Figma** - UI design
 - **Origami**
+- **Fusion 360**
 - **RightFont5** - Font manager
 - **SF Symbols** 
 ### Writing
