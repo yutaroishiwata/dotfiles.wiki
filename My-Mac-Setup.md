@@ -5,6 +5,7 @@
 - **1Passwords** - Password manager
 ### Messaging
 - **Slack**
+- **Zoom**
 - **Messenger**
 - **Discord**
 - **LINE**
