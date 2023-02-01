@@ -64,6 +64,9 @@
 #### Unlock Mac with Apple Watch
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
+#### Change tap to click
+- Trackpad > Turn on 'Tap to click'
+
 ## Development
 #### [Install Homebrew](https://brew.sh)
 ```bash
