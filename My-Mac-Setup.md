@@ -1,7 +1,7 @@
 ## Applications
 ### Productivity
 - **Spark** - Email client
-- **1Passwords** - Password manager
+- **1Password** - Password manager
 - **Habitify**
 ### Messaging
 - **Slack**
