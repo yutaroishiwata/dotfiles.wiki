@@ -3,6 +3,11 @@
 - **Spark** - Email client
 - **Spotify** - Music streaming service
 - **1Passwords** - Password manager
+### Messaging
+- **Slack**
+- **Messenger**
+- **Discord**
+- **LINE**
 ### Code
 - **[iTerm2](https://iterm2.com)** - Amaizing terminal
 - **Mac Vim** - Text editor
