@@ -13,7 +13,7 @@
 - **[iTerm2](https://iterm2.com)** - Amaizing terminal
 - **Mac Vim** - Text editor
 - **Xcode** - IDE for MacOS
-- **VS code** - Code editor
+- **Visual Studio Code** - Code editor
 - **[Processing](https://processing.org/download/)**  - IDE for Processing
 - **[Aruduino](https://www.arduino.cc/en/main/software)** - IDE for Aruduino
 ### Design
