@@ -67,6 +67,9 @@
 #### Change tap to click
 - Trackpad > Turn on 'Tap to click'
 
+#### Tracking speed fastest
+- Trackpad > Tracking speed
+
 ## Development
 #### [Install Homebrew](https://brew.sh)
 ```bash
