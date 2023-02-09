@@ -1,6 +1,6 @@
 ## Applications
 ### Productivity
-- **Spark** - Email client
+- **[Spark2](https://apps.apple.com/app/spark-email-app-by-readdle/id1176895641)** - Email client
 - **1Password** - Password manager
 - **Habitify**
 ### Messaging
