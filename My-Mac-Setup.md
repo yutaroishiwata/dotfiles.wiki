@@ -60,10 +60,10 @@
 - Keyboard > keyboard > ✅ Use F1, F2, etc. as standard function keys
 
 #### ON Firewall
-- Security & Privacy > Firewall > Turn On Firewall
+- Privacy & Security > Firewall > Turn On Firewall
 
 #### Unlock Mac with Apple Watch
-- Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
+- Privacy & Security > ✅ Use your Apple Watch to unlock apps and your Mac
 
 #### Allow 'Clipy' access to input monitoring
 - Privacy & Security > Input Monitoring > Add 'Clipy'
