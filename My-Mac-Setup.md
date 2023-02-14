@@ -65,6 +65,9 @@
 #### Unlock Mac with Apple Watch
 - Security & Privacy > ✅ Use your Apple Watch to unlock apps and your Mac
 
+#### Control access to input monitoring for 'Clipy'
+- Privacy & Security > Input Monitoring > Add 'Clipy'
+
 #### Change tap to click
 - Trackpad > Turn on 'Tap to click'
 
