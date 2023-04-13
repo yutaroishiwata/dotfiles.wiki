@@ -112,7 +112,7 @@ $ npm install --global gulp-cli
 
 ## Misc
 #### Clipy settings
-※ Privacy & Security > Input Monitoring > + (Add Clipy)
+※ **Privacy & Security > Input Monitoring > + (Add Clipy)**
 - Clipy > Prefarence > Shortcuts > main : `command double tap`
 - Clipy > Prefarence > Shortcuts > History : `Shift + Command + H`
 - Clipy > Prefarence > Shortcuts > Snippets : `Shift + Command + S`
