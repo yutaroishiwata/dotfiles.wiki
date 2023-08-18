@@ -19,7 +19,6 @@
 ### Design
 - **Sketch** - UI design
 - **Figma** - UI design
-- **Origami**
 - **Fusion 360** - CAD
 - **RightFont5** - Font manager
 - **SF Symbols** 
@@ -30,9 +29,9 @@
 - **Capture one** - Photo editor
 ### Utilities
 - **[Clipy](https://github.com/Clipy/Clipy)**  - Snippet tool
-- **Magnet** - Organize workspace
+- **[Magnet](https://magnet.crowdcafe.com)** - Organize workspace
 - **[MonitorControl](https://github.com/MonitorControl/MonitorControl#readme)** - Control display brightness & volume
-- **AppCleaner**
+- **[AppCleaner](https://freemacsoft.net/appcleaner/)**
 - **[MeetingBar](https://github.com/leits/MeetingBar)**
 - **[Finicky](https://github.com/johnste/finicky)**
 ### Browsers
@@ -41,6 +40,7 @@
 - ~~**PDF Expert**~~
 - ~~**DeepL** - Translation~~
 - ~~**Spotify** - Music streaming service~~
+- ~~**Origami**~~
 
 ## System Preference
 #### Sync files via iCloud Drive
