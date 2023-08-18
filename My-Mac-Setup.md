@@ -34,6 +34,7 @@
 - **[MonitorControl](https://github.com/MonitorControl/MonitorControl#readme)** - Control display brightness & volume
 - **AppCleaner**
 - **[MeetingBar](https://github.com/leits/MeetingBar)**
+- **[Finicky](https://github.com/johnste/finicky)**
 ### Browsers
 - **Google chrome** - Browser
 ### Archived
