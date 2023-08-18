@@ -38,9 +38,9 @@
 ### Browsers
 - **Google chrome** - Browser
 ### Archived
-- **PDF Expert**
-- **DeepL** - translation
-- **Spotify** - Music streaming service
+- ~~**PDF Expert**~~
+- ~~**DeepL** - Translation~~
+- ~~**Spotify** - Music streaming service~~
 
 ## System Preference
 #### Sync files via iCloud Drive
