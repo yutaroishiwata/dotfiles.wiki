@@ -11,7 +11,7 @@
 - **LINE**
 ### Code
 - **[iTerm2](https://iterm2.com)** - Amaizing terminal
-- **Mac Vim** - Text editor
+- **[Mac Vim](https://github.com/macvim-dev/macvim)** - Text editor
 - **Xcode** - IDE for MacOS
 - **Visual Studio Code** - Code editor
 - **[Processing](https://processing.org/download/)**  - IDE for Processing
