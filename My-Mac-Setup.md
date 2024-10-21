@@ -76,7 +76,7 @@
 #### Tracking speed fastest
 - Trackpad > Tracking speed
 
-#### Disabled window resizing
+#### Disable built-in window resizing (Using [Magnet](https://magnet.crowdcafe.com))
 - Desktop & Dock > Windows > Tile by dragging windows to screen edges
 
 ## Development
