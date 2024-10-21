@@ -76,6 +76,9 @@
 #### Tracking speed fastest
 - Trackpad > Tracking speed
 
+#### Disabled window resizing
+- Desktop & Dock > Windows > Tile by dragging windows to screen edges
+
 ## Development
 #### [Install Homebrew](https://brew.sh)
 ```bash
